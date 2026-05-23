@@ -1,0 +1,9 @@
+.tech-badge {
+    background: linear-gradient(135deg, #b32e7d 0%, #764ba2 100%);
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    display: inline-block;
+}
